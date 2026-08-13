@@ -1,0 +1,14 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# NPM & Security
+package-lock.json
+npm-debug.log*
+.npm/
+.npmauditignore
